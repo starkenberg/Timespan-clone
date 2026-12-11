@@ -1,0 +1,37 @@
+[
+  { "id": "e101", "era": 1, "blocks": ["fields"], "art": "drought",
+    "immediate": { "lose": { "food": 1 } } },
+  { "id": "e102", "era": 1, "blocks": ["forest"], "art": "wolf",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "power" }, "min": 1 }, "fail": { "lose": { "food": 2 } } } },
+  { "id": "e103", "era": 1, "blocks": ["home"], "art": "spring",
+    "immediate": { "gain": { "food": 2 } } },
+  { "id": "e104", "era": 1, "blocks": ["quarry"], "art": "caravan",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "trade" }, "min": 1 }, "pass": { "gain": { "gold": 2 } } } },
+
+  { "id": "e201", "era": 2, "blocks": ["fields"], "art": "flood",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "farming" }, "min": 2 }, "fail": { "lose": { "food": 2 } } } },
+  { "id": "e202", "era": 2, "blocks": ["market"], "art": "torch",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "power" }, "min": 2 }, "fail": { "glory": -3 } } },
+  { "id": "e203", "era": 2, "blocks": ["academy"], "art": "feast",
+    "immediate": { "gloryPer": { "counter": { "kind": "tag", "tag": "faith" }, "glory": 1 } } },
+  { "id": "e204", "era": 2, "blocks": ["quarry"], "art": "rockfall",
+    "immediate": { "lose": { "stone": 1 } } },
+
+  { "id": "e301", "era": 3, "blocks": ["home"], "art": "crow",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "learning" }, "min": 2 }, "fail": { "glory": -3 } } },
+  { "id": "e302", "era": 3, "blocks": ["council"], "art": "swords",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "power" }, "min": 3 }, "fail": { "glory": -4 } } },
+  { "id": "e303", "era": 3, "blocks": ["forest"], "art": "nugget",
+    "immediate": { "gain": { "gold": 3 } } },
+  { "id": "e304", "era": 3, "blocks": ["fields"], "art": "blight",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "farming" }, "min": 3 }, "fail": { "lose": { "food": 2 } } } },
+
+  { "id": "e401", "era": 4, "blocks": ["market"], "art": "storm",
+    "immediate": { "lose": { "wood": 2 } } },
+  { "id": "e402", "era": 4, "blocks": ["quarry"], "art": "lyre",
+    "immediate": { "gloryPer": { "counter": { "kind": "type", "cardType": "culture" }, "glory": 1 } } },
+  { "id": "e403", "era": 4, "blocks": ["academy"], "art": "siege",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "power" }, "min": 4 }, "fail": { "glory": -5 } } },
+  { "id": "e404", "era": 4, "blocks": ["home"], "art": "voyage",
+    "check": { "condition": { "counter": { "kind": "tag", "tag": "trade" }, "min": 3 }, "pass": { "glory": 4 } } }
+]

@@ -1,0 +1,43 @@
+{
+  "rounds": 12,
+  "roundsPerEra": 3,
+  "marketSize": 5,
+  "startResources": {
+    "food": 3,
+    "wood": 1,
+    "stone": 1,
+    "knowledge": 0,
+    "gold": 1
+  },
+  "startFolk": 3,
+  "maxFolk": 6,
+  "foodPerFolk": 1,
+  "starvationGlory": 2,
+  "restFood": 1,
+  "leftoverPer": 3,
+  "ranks": [
+    {
+      "id": "forgotten",
+      "min": 0
+    },
+    {
+      "id": "bronze",
+      "min": 60
+    },
+    {
+      "id": "silver",
+      "min": 80
+    },
+    {
+      "id": "gold",
+      "min": 95
+    },
+    {
+      "id": "legend",
+      "min": 110
+    }
+  ],
+  "leftoverExcludes": [
+    "food"
+  ]
+}

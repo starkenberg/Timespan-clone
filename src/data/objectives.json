@@ -1,0 +1,17 @@
+[
+  { "id": "o101", "era": 1, "glory": 4, "art": "hut",        "condition": { "counter": { "kind": "type", "cardType": "building" }, "min": 2 } },
+  { "id": "o102", "era": 1, "glory": 4, "art": "tally",      "condition": { "counter": { "kind": "tag", "tag": "learning" }, "min": 1 } },
+  { "id": "o103", "era": 1, "glory": 4, "art": "family",     "condition": { "counter": { "kind": "folk" }, "min": 4 } },
+
+  { "id": "o201", "era": 2, "glory": 6, "art": "granary",    "condition": { "counter": { "kind": "resource", "resource": "food" }, "min": 4 } },
+  { "id": "o202", "era": 2, "glory": 6, "art": "temple",     "condition": { "counter": { "kind": "tag", "tag": "faith" }, "min": 2 } },
+  { "id": "o203", "era": 2, "glory": 6, "art": "forge",      "condition": { "counter": { "kind": "tag", "tag": "craft" }, "min": 2 } },
+
+  { "id": "o301", "era": 3, "glory": 8, "art": "coins",      "condition": { "counter": { "kind": "resource", "resource": "gold" }, "min": 4 } },
+  { "id": "o302", "era": 3, "glory": 8, "art": "columns",    "condition": { "counter": { "kind": "distinctTypes" }, "min": 4 } },
+  { "id": "o303", "era": 3, "glory": 8, "art": "books",      "condition": { "counter": { "kind": "tag", "tag": "learning" }, "min": 3 } },
+
+  { "id": "o401", "era": 4, "glory": 10, "art": "cathedral", "condition": { "counter": { "kind": "type", "cardType": "monument" }, "min": 2 } },
+  { "id": "o402", "era": 4, "glory": 10, "art": "fortress",  "condition": { "counter": { "kind": "tag", "tag": "power" }, "min": 4 } },
+  { "id": "o403", "era": 4, "glory": 10, "art": "cityhall",  "condition": { "counter": { "kind": "cards" }, "min": 14 } }
+]

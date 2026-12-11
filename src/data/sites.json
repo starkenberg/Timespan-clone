@@ -1,0 +1,10 @@
+[
+  { "id": "fields",   "slots": 2, "blockable": true,  "action": { "kind": "gain", "gain": { "food": 2 } } },
+  { "id": "forest",   "slots": 2, "blockable": true,  "action": { "kind": "gain", "gain": { "wood": 2 } } },
+  { "id": "quarry",   "slots": 1, "blockable": true,  "action": { "kind": "gain", "gain": { "stone": 2 } } },
+  { "id": "academy",  "slots": 1, "blockable": true,  "action": { "kind": "gain", "gain": { "knowledge": 2 } } },
+  { "id": "market",   "slots": 1, "blockable": true,  "action": { "kind": "market", "gold": 1, "choiceAmount": 1 } },
+  { "id": "workshop", "slots": 2, "blockable": false, "action": { "kind": "build" } },
+  { "id": "home",     "slots": 1, "blockable": true,  "action": { "kind": "grow", "cost": { "food": 2 }, "max": 6 } },
+  { "id": "council",  "slots": 1, "blockable": true,  "action": { "kind": "reserve", "gold": 1, "maxReserve": 2 } }
+]
