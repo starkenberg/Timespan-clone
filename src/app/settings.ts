@@ -10,7 +10,7 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
   animations: 'full',
-  confirmBuild: true,
+  confirmBuild: false,
   confirmEnd: true,
   textSize: 'normal',
   tutorialSeen: false,
