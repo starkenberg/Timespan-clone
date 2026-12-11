@@ -1767,8 +1767,8 @@ button.card:hover {
   inset: 0;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  opacity: 0.55;
-  filter: sepia(0.3);
+  opacity: 0.5;
+  filter: sepia(0.35) blur(1.5px);
 }
 .hero-art {
   width: 100%;

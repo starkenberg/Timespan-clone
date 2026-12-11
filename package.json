@@ -13,7 +13,9 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test --trace off",
     "simulate": "vitest run tests/sim/balance.test.ts --reporter=verbose",
-    "fixtures": "vitest run tests/sim/fixtures.test.ts"
+    "fixtures": "vitest run tests/sim/fixtures.test.ts",
+    "docs:cards": "vite-node scripts/gen-docs.ts",
+    "test:all": "npm run typecheck && npm test && npm run build && npm run test:e2e"
   },
   "dependencies": {
     "@fontsource/alegreya": "^5.3.1",
