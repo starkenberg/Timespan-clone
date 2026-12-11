@@ -157,7 +157,7 @@ export class SaveStore {
 }
 
 /** Startpunkter för varje runda (index i handlingslistan) – för återställning. */
-export function roundRestorePoints(actions: GameAction[]): { round: number; index: number }[] {
+export function roundRestorePoints(actions: readonly GameAction[]): { round: number; index: number }[] {
   const pts = [{ round: 1, index: 0 }];
   actions.forEach((a, i) => {
     if (a.type === 'END_WORK') pts.push({ round: pts.length + 1, index: i + 1 });

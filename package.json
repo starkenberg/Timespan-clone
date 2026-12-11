@@ -12,9 +12,13 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test --trace off",
-    "simulate": "vitest run tests/sim --reporter=verbose"
+    "simulate": "vitest run tests/sim/balance.test.ts --reporter=verbose",
+    "fixtures": "vitest run tests/sim/fixtures.test.ts"
   },
   "dependencies": {
+    "@fontsource/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

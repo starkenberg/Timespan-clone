@@ -1,0 +1,13 @@
+{
+  "name": "Krönika",
+  "short_name": "Krönika",
+  "description": "Ett solospel om ett folks väg genom fyra tidsåldrar.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#2a1d12",
+  "theme_color": "#2b2118",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

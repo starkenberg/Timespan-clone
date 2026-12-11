@@ -50,6 +50,8 @@ export interface Engine {
   siteStatus(state: GameState, site: SiteId): ValidationResult;
   cardCost(state: GameState, cardId: string): Required<Resources>;
   canAffordCard(state: GameState, cardId: string): boolean;
+  /** Hur kortet skulle betalas (egna resurser först, sedan guld). `null` = inte råd. */
+  paymentFor(state: GameState, cardId: string): Required<Resources> | null;
   count(state: GameState, counter: Counter): number;
   conditionMet(state: GameState, condition: Condition): boolean;
   blockedSites(state: GameState): SiteId[];
@@ -528,6 +530,7 @@ export function createEngine(data: GameData): Engine {
     siteStatus,
     cardCost,
     canAffordCard,
+    paymentFor: (state, cardId) => paymentPlan(state.player.resources, cardCost(state, cardId)),
     count,
     conditionMet,
     blockedSites,
